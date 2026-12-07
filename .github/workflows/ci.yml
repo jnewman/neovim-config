@@ -3,6 +3,9 @@ name: CI
 on:
   push:
     branches: ["**"]
+  # Lets update-flake.yml run CI on its PR branch: pushes made with
+  # GITHUB_TOKEN don't trigger `push` workflows, but dispatches do.
+  workflow_dispatch: {}
 
 jobs:
   lint:
