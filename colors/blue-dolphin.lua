@@ -5,7 +5,7 @@
 --
 -- Background and foreground are taken verbatim from Ghostty. Blue Dolphin's
 -- background (#006984) is a mid-luminance teal, so contrast against it is capped at
--- 6.26:1 (pure white) — the same squeeze Fairyfloss has. Accents therefore keep
+-- 6.26:1 (pure white). Accents therefore keep
 -- their Ghostty hue and are lifted only as far as their floor: 4.5:1 for the
 -- high-traffic slots (base03/0B/0D/0F), 3:1 for the rest. The result is pastel by
 -- construction; that is Blue Dolphin.
