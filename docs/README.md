@@ -15,7 +15,7 @@ Grouped into five day/night [theme pairs](themes.md).
 
 - [belafonte-day](plugins/belafonte-day.md) — `earthy` day: Ghostty's Belafonte Day
 - [melange-nvim](plugins/melange.md) — `earthy` night: warm low-contrast
-- [fairyfloss](plugins/fairyfloss.md) — `cyber` day: soft purple with pastel accents
+- [adventure-time](plugins/adventure-time.md) — `cyber` day: deep navy with warm peach and bold accents
 - [tokyonight-nvim](plugins/tokyonight.md) — `cyber` night: deep blue/purple (Moon)
 - [django-smooth](plugins/django-smooth.md) — `emerald` day: soft green with warm accents
 - [django-reborn-again](plugins/django-reborn-again.md) — `emerald` night: darker green

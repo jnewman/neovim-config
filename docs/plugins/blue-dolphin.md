@@ -21,7 +21,7 @@ themes.
   pair member, not the luminance
 - Background (`#006984`) and foreground come verbatim from Ghostty
 - That background is **mid-luminance**, so contrast against it is capped at
-  6.26:1 (pure white) — the same squeeze [fairyfloss](fairyfloss.md) has. Accents
+  6.26:1 (pure white). Accents
   keep their Ghostty hue and are lifted only as far as their floor: 4.5:1 for the
   high-traffic slots, 3:1 for the rest. The palette is pastel by construction
 

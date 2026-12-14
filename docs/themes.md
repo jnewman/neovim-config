@@ -9,7 +9,7 @@ light/dark setting picks the slot; `<leader>tt` picks the pair.
 | Pair | Day | Night |
 |------|-----|-------|
 | `earthy` | [belafonte-day](plugins/belafonte-day.md) | [melange](plugins/melange.md) |
-| `cyber` | [fairyfloss](plugins/fairyfloss.md) | [tokyonight](plugins/tokyonight.md) (Moon) |
+| `cyber` | [adventure-time](plugins/adventure-time.md) | [tokyonight](plugins/tokyonight.md) (Moon) |
 | `emerald` | [django-smooth](plugins/django-smooth.md) | [django-reborn-again](plugins/django-reborn-again.md) |
 | `black` | [chalk](plugins/chalk.md) | [gruvbox-dark-hard](plugins/gruvbox-dark-hard.md) |
 | `blue` | [blue-dolphin](plugins/blue-dolphin.md) | [hivacruz](plugins/hivacruz.md) |
@@ -18,7 +18,7 @@ Each pair mirrors a Ghostty `theme = light:...,dark:...` line, so the editor
 matches the surrounding terminal.
 
 > **"Day" is the pair member, not the luminance.** Only `earthy` is a genuine
-> light/dark pair. fairyfloss (`#5a5475`), both django themes, chalk (`#2b2d2e`),
+> light/dark pair. adventure-time (`#1f1d45`), both django themes, chalk (`#2b2d2e`),
 > and blue-dolphin (`#006984`) are dark-background themes that happen to sit in
 > day slots.
 

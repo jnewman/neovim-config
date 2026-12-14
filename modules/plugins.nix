@@ -15,7 +15,7 @@ let
       pkg = pkgs.vimPlugins.melange-nvim;
     }
     {
-      # Generates the belafonte-day, fairyfloss, chalk, gruvbox-dark-hard,
+      # Generates the belafonte-day, adventure-time, chalk, gruvbox-dark-hard,
       # blue-dolphin, hivacruz, django-smooth, and django-reborn-again
       # colorschemes in colors/ from base16 palettes.
       name = "mini-base16";

@@ -21,7 +21,7 @@ local theme_pairs = {
   },
   {
     id = "cyber",
-    day = { scheme = "fairyfloss", bg = "dark" },
+    day = { scheme = "adventure-time", bg = "dark" },
     night = { scheme = "tokyonight-moon", bg = "dark" },
   },
   {
