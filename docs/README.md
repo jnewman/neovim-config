@@ -2,7 +2,7 @@
 
 ## Editor
 
-- [Core keymaps](editor.md) — non-plugin keybindings (window navigation, editing, bottom terminal)
+- [Core keymaps](editor.md) — non-plugin keybindings (window navigation, editing, bottom terminal, language servers) and project-local config
 - [Theme pairs](themes.md) — day/night colorscheme pairs, `<leader>tt`, OS appearance detection
 
 ## Plugins
