@@ -38,3 +38,4 @@ opt.listchars = {
 }
 
 vim.g.editorconfig = true
+vim.o.exrc = true

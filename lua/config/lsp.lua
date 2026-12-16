@@ -65,10 +65,72 @@ vim.lsp.config("pyright", {
   },
 })
 
+-- Dependency and toolchain sources that `gd` jumps into. They belong to the
+-- project that is already open, not to a new rust-analyzer of their own.
+local function rust_library_dirs()
+  local home = vim.env.HOME
+  local cargo_home = vim.env.CARGO_HOME or (home .. "/.cargo")
+  local rustup_home = vim.env.RUSTUP_HOME or (home .. "/.rustup")
+  return {
+    cargo_home .. "/registry/src/",
+    cargo_home .. "/git/checkouts/",
+    rustup_home .. "/toolchains/",
+    "/nix/store/", -- nixpkgs rustc's sysroot sources
+  }
+end
+
+-- Root rust-analyzer at the Cargo workspace, not the nearest member crate:
+-- one server per workspace, and it sees the workspace's settings. `cargo
+-- metadata` resolves the root; without cargo, fall back to the nearest crate.
+local function rust_root_dir(bufnr, on_dir)
+  local fname = vim.api.nvim_buf_get_name(bufnr)
+
+  for _, dir in ipairs(rust_library_dirs()) do
+    if vim.startswith(fname, dir) then
+      local client = vim.lsp.get_clients({ name = "rust_analyzer" })[1]
+      if client then
+        on_dir(client.root_dir)
+        return
+      end
+      break
+    end
+  end
+
+  local crate_dir = vim.fs.root(fname, "Cargo.toml")
+  if not crate_dir then
+    on_dir(vim.fs.root(fname, ".git"))
+    return
+  end
+
+  local ok = pcall(vim.system, {
+    "cargo",
+    "metadata",
+    "--no-deps",
+    "--format-version",
+    "1",
+    "--manifest-path",
+    crate_dir .. "/Cargo.toml",
+  }, { text = true }, function(out)
+    local root = crate_dir
+    if out.code == 0 then
+      local decoded, meta = pcall(vim.json.decode, out.stdout)
+      if decoded and type(meta) == "table" and meta.workspace_root then
+        root = meta.workspace_root
+      end
+    end
+    vim.schedule(function()
+      on_dir(root)
+    end)
+  end)
+  if not ok then
+    on_dir(crate_dir)
+  end
+end
+
 vim.lsp.config("rust_analyzer", {
   cmd = cmd("rust-analyzer"),
   filetypes = { "rust" },
-  root_markers = { "Cargo.toml", "Cargo.lock", ".git" },
+  root_dir = rust_root_dir,
 })
 
 vim.lsp.config("ts_ls", {

@@ -45,3 +45,41 @@ mode, so the cursor returns to the prompt without hiding and re-showing the spli
 |-----|------|--------|
 | `<C-/>` | Normal / Terminal | Toggle the bottom terminal |
 | `<Esc><Esc>` | Terminal | Leave terminal-insert mode (`<C-\><C-n>`) |
+
+## Language servers
+
+Set in `lua/config/lsp.lua`. These keys apply in any buffer with a language
+server attached.
+
+| Key | Mode | Action |
+|-----|------|--------|
+| `gd` | Normal | Go to definition |
+| `gD` | Normal | Go to declaration |
+| `gr` | Normal | Go to references |
+| `K` | Normal | Hover docs |
+| `<leader>rn` | Normal | Rename symbol |
+| `<leader>ca` | Normal | Code action |
+| `[d` / `]d` | Normal | Previous / next diagnostic |
+
+rust-analyzer is rooted at the Cargo workspace (from `cargo metadata`), so one
+server covers every member crate. Files that `gd` opens in dependency or
+toolchain sources (`~/.cargo/registry`, `~/.rustup`, `/nix/store`) reuse that
+server. It needs the project's `cargo` on `PATH` (e.g. from its dev shell) to
+load dependencies; without it, `gd` into crates returns no location.
+
+## Project-local config
+
+`exrc` is on: Neovim runs a `.nvim.lua` in the directory it starts in and in
+each parent directory, once you have trusted that file. Neovim prompts the
+first time it finds an untrusted file, and again whenever the file changes.
+Trust is per file (`:trust`, `:trust ++deny`, `:trust ++remove`); there is no
+directory-wide trust.
+
+Use it for per-project language-server settings, e.g. enabling a Cargo feature
+so rust-analyzer analyzes code behind it:
+
+```lua
+vim.lsp.config("rust_analyzer", {
+  settings = { ["rust-analyzer"] = { cargo = { features = { "oxigraph/spanner" } } } },
+})
+```
