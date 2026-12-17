@@ -2,10 +2,10 @@
 
 ## Purpose
 
-The day half of the **`cyber`** pair; [tokyonight](tokyonight.md) Moon is the
-night half. A port of Ghostty's "Adventure Time" terminal theme — a deep navy
-background with a warm peach foreground and saturated orange, gold, green, and
-blue accents.
+**Not in any theme pair.** It was the `cyber` day slot until
+[cyberpunk](cyberpunk.md) replaced it, and is kept for manual use. A port of
+Ghostty's "Adventure Time" terminal theme — a deep navy background with a warm
+peach foreground and saturated orange, gold, green, and blue accents.
 
 Adventure Time has no maintained Neovim colorscheme, so it lives in this repo at
 `colors/adventure-time.lua` and generates its highlight groups with
@@ -15,12 +15,13 @@ and markview.
 
 ## Keybindings
 
-See [theme pairs](../themes.md) — `<leader>tt` cycles pairs, not individual
-themes.
+None. `<leader>tt` cycles [theme pairs](../themes.md), which skip this theme;
+load it with `:colorscheme adventure-time`. A theme pair switch or an OS
+light/dark change replaces it again.
 
 ## Config Notes
 
-- Despite the day slot this is a **dark-background** theme (`#1f1d45`)
+- A **dark-background** theme (`#1f1d45`)
 - Background, foreground, and visual selection come verbatim from Ghostty
 - Accents are Ghostty's ANSI colors; red uses the bright variant (`#fc5f5a`)
   because normal red (`#bd0013`) is only 2.40:1 against the background
