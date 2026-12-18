@@ -15,13 +15,13 @@ Lives alongside [diffview-nvim](diffview.md) (`<leader>gd`/`gh`/`gH`/`gc`); Diff
 
 | Key | Mode | Action |
 |-----|------|--------|
-| `<leader>gbb` | Normal | Open the repo's changed files (`:DiffBanditGit`) |
-| `<leader>gbs` | Normal | Staged changes only (`:DiffBanditGit --staged`) |
-| `<leader>gbf` | Normal | Diff the current file (`:DiffBanditGitCurrent`) |
-| `<leader>gbc` | Normal | Toggle the commit panel (`:DiffBanditCommitPanel`) |
-| `<leader>gbl` | Normal | Browse the commit log (`:DiffBanditGitLog`) |
-| `<leader>gbm` | Normal | Git workflow menu (`:DiffBanditGitMenu`) |
-| `<leader>gbq` | Normal | Close the DiffBandit view (`:DiffBanditClose`) |
+| `<leader>gbb` | Normal | Open the repo's changed files (`:DiffBandit git`) |
+| `<leader>gbs` | Normal | Staged changes only (`:DiffBandit git --staged`) |
+| `<leader>gbf` | Normal | Diff the current file (`:DiffBandit current`) |
+| `<leader>gbc` | Normal | Toggle the commit panel (`:DiffBandit commit`) |
+| `<leader>gbl` | Normal | Browse the commit log (`:DiffBandit log`) |
+| `<leader>gbm` | Normal | Git workflow menu (`:DiffBandit menu`) |
+| `<leader>gbq` | Normal | Close the DiffBandit view (`:DiffBandit close`) |
 
 Plugin defaults inside a diff view (press `g?` in any DiffBandit window for the live list):
 
@@ -41,4 +41,4 @@ Plugin defaults inside a diff view (press `g?` in any DiffBandit window for the 
 - Not in nixpkgs — built from the `diffbandit-nvim-src` flake input (`nix flake update diffbandit-nvim-src` to bump)
 - Uses default `diffbandit.setup()` — no custom options configured
 - Smooth bezier connectors render in terminals with Kitty graphics (Ghostty, Kitty) on Neovim 0.12+; elsewhere it falls back to Unicode glyphs
-- Other commands: `:DiffBandit <left> <right>`, `:DiffBanditBuffers`, `:DiffBanditFolderDiff`, `:DiffBanditGitCompare`, `:DiffBanditMerge`
+- Other subcommands (`:DiffBandit help` lists them all): `diff <left> <right>`, `buffers`, `folder`, `compare`, `merge`, `branches`, `stashes`
