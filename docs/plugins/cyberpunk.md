@@ -2,7 +2,7 @@
 
 ## Purpose
 
-The day half of the **`cyber`** pair; [tokyonight](tokyonight.md) Moon is the
+The day half of the **`cyber`** pair; [adventure-time](adventure-time.md) is the
 night half. A port of Ghostty's "Cyberpunk" terminal theme: a deep purple
 background with neon green, cyan, pink, and yellow accents.
 

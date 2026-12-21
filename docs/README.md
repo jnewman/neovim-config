@@ -16,14 +16,13 @@ Grouped into five day/night [theme pairs](themes.md).
 - [belafonte-day](plugins/belafonte-day.md) — `earthy` day: Ghostty's Belafonte Day
 - [melange-nvim](plugins/melange.md) — `earthy` night: warm low-contrast
 - [cyberpunk](plugins/cyberpunk.md) — `cyber` day: deep purple with neon accents
-- [tokyonight-nvim](plugins/tokyonight.md) — `cyber` night: deep blue/purple (Moon)
+- [adventure-time](plugins/adventure-time.md) — `cyber` night: deep navy with warm peach and bold accents
 - [django-smooth](plugins/django-smooth.md) — `emerald` day: soft green with warm accents
 - [django-reborn-again](plugins/django-reborn-again.md) — `emerald` night: darker green
 - [chalk](plugins/chalk.md) — `black` day: charcoal with saturated accents
 - [gruvbox-dark-hard](plugins/gruvbox-dark-hard.md) — `black` night: near-black gruvbox
 - [blue-dolphin](plugins/blue-dolphin.md) — `blue` day: pastels over saturated teal
 - [hivacruz](plugins/hivacruz.md) — `blue` night: dark navy, Atelier Sulphurpool accents
-- [adventure-time](plugins/adventure-time.md) — unpaired, manual only: deep navy with warm peach and bold accents
 
 ### Editor
 
