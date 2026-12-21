@@ -1,9 +1,3 @@
-require("tokyonight").setup({
-  style = "moon",
-  transparent = false,
-  terminal_colors = true,
-})
-
 -- melange is configured via vim globals rather than a setup() function, and needs
 -- none of them at their non-default values. Every other scheme below lives in
 -- colors/ and generates its groups with mini.base16.
@@ -11,8 +5,8 @@ require("tokyonight").setup({
 -- Theme pairs, each mirroring a Ghostty `theme = light:...,dark:...` line. `bg` is
 -- the colorscheme's actual luminance, which is NOT the same as its slot: every day
 -- scheme except belafonte-day is a dark-background theme, so "day" names the pair
--- member rather than a claim about lightness. melange and tokyonight both read
--- 'background', so this config assigns it instead of letting the terminal decide.
+-- member rather than a claim about lightness. melange reads 'background', so this
+-- config assigns it instead of letting the terminal decide.
 local theme_pairs = {
   {
     id = "earthy",
@@ -22,7 +16,7 @@ local theme_pairs = {
   {
     id = "cyber",
     day = { scheme = "cyberpunk", bg = "dark" },
-    night = { scheme = "tokyonight-moon", bg = "dark" },
+    night = { scheme = "adventure-time", bg = "dark" },
   },
   {
     id = "emerald",

@@ -2,8 +2,8 @@
 
 ## Purpose
 
-**Not in any theme pair.** It was the `cyber` day slot until
-[cyberpunk](cyberpunk.md) replaced it, and is kept for manual use. A port of
+The night half of the **`cyber`** pair; [cyberpunk](cyberpunk.md) is the day
+half. A port of
 Ghostty's "Adventure Time" terminal theme — a deep navy background with a warm
 peach foreground and saturated orange, gold, green, and blue accents.
 
@@ -15,9 +15,8 @@ and markview.
 
 ## Keybindings
 
-None. `<leader>tt` cycles [theme pairs](../themes.md), which skip this theme;
-load it with `:colorscheme adventure-time`. A theme pair switch or an OS
-light/dark change replaces it again.
+See [theme pairs](../themes.md). `<leader>tt` cycles pairs, not individual
+themes.
 
 ## Config Notes
 
