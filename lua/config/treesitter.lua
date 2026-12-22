@@ -22,6 +22,7 @@ require("nvim-treesitter").setup({ install_dir = ts_install_dir })
 -- Neovim maps most 1:1; register the exceptions so get_lang() resolves them.
 vim.treesitter.language.register("tsx", "typescriptreact")
 vim.treesitter.language.register("hcl", { "terraform", "terraform-vars" })
+vim.treesitter.language.register("yaml", "yaml.helm-values")
 
 -- Enable treesitter highlighting + indentation for a buffer, if a parser for its
 -- filetype is bundled. Both start()/language.add() are pcall'd: a missing parser

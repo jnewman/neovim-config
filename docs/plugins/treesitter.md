@@ -25,6 +25,6 @@ ignored. Highlighting and indentation are therefore driven by Neovim core in
   `indentexpr` to `require('nvim-treesitter').indentexpr()`. A filetype with no
   bundled parser silently keeps regex syntax.
 - Filetype→language exceptions are registered explicitly: `typescriptreact`→`tsx`,
-  `terraform`/`terraform-vars`→`hcl`.
+  `terraform`/`terraform-vars`→`hcl`, `yaml.helm-values`→`yaml`.
 - `scripts/ts-smoke.sh` verifies (headless, no compiler on PATH) that parsers load
   and highlighting activates.

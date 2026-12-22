@@ -33,6 +33,24 @@ vim.lsp.config("yamlls", {
   },
 })
 
+-- Helm charts. helm-ls.nvim (lua/config/helm.lua) gives chart templates the
+-- `helm` filetype and values files `yaml.helm-values`, so yamlls never sees the
+-- `{{ ... }}` syntax it can't parse. helm_ls spawns its own yaml-language-server
+-- for the YAML parts of templates, with the Kubernetes schema applied.
+vim.lsp.config("helm_ls", {
+  cmd = { "helm_ls", "serve" },
+  filetypes = { "helm", "yaml.helm-values" },
+  root_markers = { "Chart.yaml" },
+  capabilities = {
+    workspace = { didChangeWatchedFiles = { dynamicRegistration = true } },
+  },
+  settings = {
+    ["helm-ls"] = {
+      yamlls = { path = "yaml-language-server" },
+    },
+  },
+})
+
 vim.lsp.config("jsonls", {
   cmd = { "vscode-json-language-server", "--stdio" },
   filetypes = { "json", "jsonc" },
@@ -204,6 +222,7 @@ vim.lsp.config("marksman", {
 vim.lsp.enable({
   "lua_ls",
   "yamlls",
+  "helm_ls",
   "jsonls",
   "pyright",
   "rust_analyzer",

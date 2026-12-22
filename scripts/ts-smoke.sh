@@ -15,7 +15,7 @@ PACK=$(nix build --impure --no-link --print-out-paths --extra-experimental-featu
   --expr "$nixexpr import ./modules/treesitter-parsers.nix {
     inherit pkgs;
     nvim-treesitter = pkgs.vimPlugins.nvim-treesitter;
-    languages = [ \"bash\" \"c\" \"go\" \"gomod\" \"gowork\" \"haskell\" \"hcl\" \"html\" \"json\" \"markdown\" \"markdown_inline\" \"python\" \"ruby\" \"rust\" \"scala\" \"tsx\" \"typescript\" \"xml\" \"yaml\" ];
+    languages = [ \"bash\" \"c\" \"go\" \"gomod\" \"gowork\" \"haskell\" \"helm\" \"hcl\" \"html\" \"json\" \"markdown\" \"markdown_inline\" \"python\" \"ruby\" \"rust\" \"scala\" \"tsx\" \"typescript\" \"xml\" \"yaml\" ];
   }")
 NVIM=$(nix build --impure --no-link --print-out-paths --extra-experimental-features 'nix-command flakes' \
   --expr "$nixexpr pkgs.neovim")

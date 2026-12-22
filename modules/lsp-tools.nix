@@ -11,6 +11,7 @@ pkgs.buildEnv {
     # ── Language servers ──────────────────────────────────────────────────────
     lua-language-server
     yaml-language-server
+    helm-ls # helm_ls; runs yaml-language-server itself for chart templates
     vscode-langservers-extracted # vscode-{json,html,css,eslint}-language-server
     pyright
     rust-analyzer
