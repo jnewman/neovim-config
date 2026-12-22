@@ -3,11 +3,11 @@
     "diffbandit-nvim-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797430883,
-        "narHash": "sha256-wqlArWfdekMJJyEURaKLoSuDaiMUiH5l5NlcwwIY2lY=",
+        "lastModified": 1797964288,
+        "narHash": "sha256-nUgnrwrCQjgSvaC+W/rvmZnK0T1Vfwn18xltKSAnvHo=",
         "owner": "CoreyKaylor",
         "repo": "diffbandit.nvim",
-        "rev": "b9b06f5fe7eb3231c07c750c9dc814c96ed48f77",
+        "rev": "a1bb6402359ce62e08f74d4b5ce6f10db8c4e819",
         "type": "github"
       },
       "original": {
