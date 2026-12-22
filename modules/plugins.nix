@@ -100,6 +100,13 @@ let
       pkg = pkgs.vimPlugins.SchemaStore-nvim;
     }
     {
+      # Sets the `helm` filetype on chart templates (so helm_ls attaches there
+      # instead of yamlls) and adds template conceal, indent hints, and
+      # if/end highlighting. Needs the tree-sitter helm parser bundled below.
+      name = "helm-ls-nvim";
+      pkg = pkgs.vimPlugins.helm-ls-nvim;
+    }
+    {
       name = "markview-nvim";
       pkg = pkgs.vimPlugins.markview-nvim;
     }
@@ -213,6 +220,7 @@ let
       "gomod"
       "gowork"
       "haskell"
+      "helm"
       "hcl"
       "html"
       "json"

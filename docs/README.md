@@ -46,6 +46,7 @@ Grouped into five day/night [theme pairs](themes.md).
 
 - [markview.nvim](plugins/markview.md) — in-editor markdown rendering
 - [csvview.nvim](plugins/csvview.md) — CSV/TSV table viewer
+- [helm-ls.nvim](plugins/helm-ls.md) — Helm chart filetypes, `helm_ls` language server, template conceal
 - [mermaid preview](plugins/mermaid.md) — inline mermaid diagrams (image.nvim + mermaid-cli)
 
 ### HTTP / API
